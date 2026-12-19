@@ -11,7 +11,7 @@ except Exception:
     )
 
 API_BASE_URL = API_BASE_URL.rstrip("/")
-REQUEST_TIMEOUT = 30
+REQUEST_TIMEOUT = 120
 
 
 class APIError(Exception):
