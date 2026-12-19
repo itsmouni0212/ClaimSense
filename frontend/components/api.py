@@ -7,7 +7,7 @@ try:
 except Exception:
     API_BASE_URL = os.getenv(
         "CLAIMSENSE_API_URL",
-        "https://hxdfkbrm-8000.inc1.devtunnels.ms/api/v1"
+        "https://claimsense-wq9w.onrender.com/api/v1"
     )
 
 API_BASE_URL = API_BASE_URL.rstrip("/")
